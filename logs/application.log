@@ -1,0 +1,40 @@
+2026-11-22 20:08:27,330 | INFO | os_simulator | OS Resource Management Simulator started
+2026-11-22 20:13:06,174 | INFO | os_simulator | OS Resource Management Simulator started
+2026-11-22 20:13:11,936 | INFO | os_simulator | User exited the simulator
+2026-11-22 20:16:30,655 | INFO | os_simulator | OS Resource Management Simulator started
+2026-11-22 22:07:09,597 | INFO | os_simulator | OS Resource Management Simulator started
+2026-11-22 22:07:31,158 | INFO | os_simulator | OS Resource Management Simulator started
+2026-11-22 22:09:04,252 | INFO | os_simulator | OS Resource Management Simulator started
+2026-11-22 22:11:39,319 | INFO | os_simulator | OS Resource Management Simulator started
+2026-11-22 22:13:48,069 | WARNING | os_simulator | Invalid main-menu choice: 0 1 0
+2026-11-22 22:13:48,070 | WARNING | os_simulator | Invalid main-menu choice: 2 0 0
+2026-11-22 22:13:48,071 | WARNING | os_simulator | Invalid main-menu choice: 3 0 2
+2026-11-22 22:13:48,072 | WARNING | os_simulator | Invalid main-menu choice: 2 1 1
+2026-11-22 22:13:48,073 | WARNING | os_simulator | Invalid main-menu choice: 0 0 2
+2026-11-22 22:13:48,074 | WARNING | os_simulator | Invalid main-menu choice: 7 5 3
+2026-11-22 22:13:48,074 | WARNING | os_simulator | Invalid main-menu choice: 3 2 2
+2026-11-22 22:13:48,075 | WARNING | os_simulator | Invalid main-menu choice: 9 0 2
+2026-11-22 22:13:48,076 | WARNING | os_simulator | Invalid main-menu choice: 2 2 2
+2026-11-22 22:13:55,551 | WARNING | os_simulator | Invalid main-menu choice: 4 3 3
+2026-11-22 22:14:01,392 | INFO | os_simulator | OS Resource Management Simulator started
+2026-11-22 22:14:03,308 | WARNING | os_simulator | Invalid main-menu choice: 0 1 0
+2026-11-22 22:14:03,309 | WARNING | os_simulator | Invalid main-menu choice: 2 0 0
+2026-11-22 22:14:03,310 | WARNING | os_simulator | Invalid main-menu choice: 3 0 2
+2026-11-22 22:14:03,311 | WARNING | os_simulator | Invalid main-menu choice: 2 1 1
+2026-11-22 22:14:03,312 | WARNING | os_simulator | Invalid main-menu choice: 0 0 2
+2026-11-22 22:14:03,313 | WARNING | os_simulator | Invalid main-menu choice: 7 5 3
+2026-11-22 22:14:03,314 | WARNING | os_simulator | Invalid main-menu choice: 3 2 2
+2026-11-22 22:14:03,315 | WARNING | os_simulator | Invalid main-menu choice: 9 0 2
+2026-11-22 22:14:03,315 | WARNING | os_simulator | Invalid main-menu choice: 2 2 2
+2026-11-22 22:14:44,624 | INFO | os_simulator | OS Resource Management Simulator started
+2026-11-22 22:14:47,335 | WARNING | os_simulator | Invalid main-menu choice: 0 1 0
+2026-11-22 22:14:47,336 | WARNING | os_simulator | Invalid main-menu choice: 2 0 0
+2026-11-22 22:14:47,337 | WARNING | os_simulator | Invalid main-menu choice: 3 0 2
+2026-11-22 22:14:47,338 | WARNING | os_simulator | Invalid main-menu choice: 2 1 1
+2026-11-22 22:14:47,338 | WARNING | os_simulator | Invalid main-menu choice: 0 0 2
+2026-11-22 22:14:47,339 | WARNING | os_simulator | Invalid main-menu choice: 7 5 3
+2026-11-22 22:14:47,340 | WARNING | os_simulator | Invalid main-menu choice: 3 2 2
+2026-11-22 22:14:47,340 | WARNING | os_simulator | Invalid main-menu choice: 9 0 2
+2026-11-22 22:14:47,341 | WARNING | os_simulator | Invalid main-menu choice: 2 2 2
+2026-11-22 22:22:18,869 | WARNING | os_simulator | Invalid main-menu choice: python -u "c:\DO NOT TOUCH\College\Sem 5 Operating System\Capstone 1\OS-Resource-Management-Simulator\reporting\charts.py"
+2026-11-23 21:16:58,648 | INFO | os_simulator | OS Resource Management Simulator started
